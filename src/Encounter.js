@@ -38,7 +38,7 @@ function Encounter(props) {
 
     return (
         <div className="encounter" >
-            <div style={{ color: 'transparent', position: 'relative', height: '0px', fontSize: '0.5vw' }}>{name}</div>
+            <div style={{ color: 'transparent', position: 'relative', height: '0px', fontSize: '0.5vw', pointerEvents: 'none' }}>{name}</div>
             <div className="encounterInner" ref={encounterObject} style={{
                 backgroundColor: filtered ? 'green' : (props.abilityFilter ? 'orange' : 'var(--color3)'),
                 borderRadius: '10px',
