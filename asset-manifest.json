@@ -1,20 +1,20 @@
 {
   "files": {
-    "main.css": "/static/css/main.81751105.css",
-    "main.js": "/static/js/main.05d659a5.js",
+    "main.css": "/static/css/main.5f28d88f.css",
+    "main.js": "/static/js/main.546957cc.js",
     "static/js/453.18583f23.chunk.js": "/static/js/453.18583f23.chunk.js",
-    "static/media/PokeInfo.txt": "/static/media/PokeInfo.bf3c203ba1c79a329f95.txt",
+    "static/media/PokeInfo.txt": "/static/media/PokeInfo.b667d41614413c8130ab.txt",
     "static/media/Kubasta.ttf": "/static/media/Kubasta.f3acd4d1b86b6f88e883.ttf",
-    "static/media/RnbEncounters.csv": "/static/media/RnbEncounters.80c6841975a1887eb045.csv",
+    "static/media/RnbEncounters.csv": "/static/media/RnbEncounters.b57baf238c6ece1b9d95.csv",
     "static/media/KarenFat.ttf": "/static/media/KarenFat.88d4afa2c106f625e65b.ttf",
     "static/media/CelticTime.ttf": "/static/media/CelticTime.0ca2fde59ad8166b8599.ttf",
     "index.html": "/index.html",
-    "main.81751105.css.map": "/static/css/main.81751105.css.map",
-    "main.05d659a5.js.map": "/static/js/main.05d659a5.js.map",
+    "main.5f28d88f.css.map": "/static/css/main.5f28d88f.css.map",
+    "main.546957cc.js.map": "/static/js/main.546957cc.js.map",
     "453.18583f23.chunk.js.map": "/static/js/453.18583f23.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.81751105.css",
-    "static/js/main.05d659a5.js"
+    "static/css/main.5f28d88f.css",
+    "static/js/main.546957cc.js"
   ]
 }
