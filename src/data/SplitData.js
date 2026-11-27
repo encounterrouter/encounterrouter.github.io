@@ -3,7 +3,7 @@ const SplitData = {
         {
             "name": "Falkner",
             "locations": [
-                "PokeWalker",
+                "Pokemon Lab",
                 "New Bark Town",
                 "Cherrygrove City",
                 "Route 29",
@@ -12,9 +12,10 @@ const SplitData = {
                 "Route 31",
                 "Dark Cave",
                 "Violet City",
-                "Sprout Tower",
+                "Route 36",
                 "Ruins of Alph",
-                "Route 32"
+                "Route 32",
+                "Sprout Tower"
             ]
         },
         {
@@ -30,9 +31,9 @@ const SplitData = {
             "name": "Whitney",
             "locations": [
                 "Route 34",
+                "Goldenrod City",
                 "Route 35",
-                "National Park",
-                "Route 36"
+                "National Park"
             ]
         },
         {
@@ -69,6 +70,7 @@ const SplitData = {
         {
             "name": "Pryce",
             "locations": [
+                "Mahogany Town",
                 "Route 43",
                 "Lake of Rage"
             ]
@@ -78,19 +80,20 @@ const SplitData = {
             "locations": [
                 "Route 44",
                 "Ice Path",
-                "Blackthorn City",
-                "Route 45"
+                "Blackthorn City"
             ]
         },
         {
-            "name": "E4",
+            "name": "E4R1",
             "locations": [
                 "Dragon's Den",
+                "Route 45",
                 "Whirl Islands",
                 "Route 27",
                 "Tohjo Falls",
                 "Route 26",
-                "Victory Road"
+                "Victory Road",
+                "Indigo Plateau"
             ]
         }
     ]

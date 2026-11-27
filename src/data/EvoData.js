@@ -59,6 +59,14 @@ const EvoData = {
         "method": "level",
         "required": "22"
     },
+    "Pikachu": {
+        "method": "friendship",
+        "required": "Friendship"
+    },
+    "Raichu": {
+        "method": "use item",
+        "required": "Thunder Stone"
+    },
     "Sandslash": {
         "method": "level",
         "required": "22"
@@ -67,21 +75,49 @@ const EvoData = {
         "method": "level",
         "required": "16"
     },
+    "Nidoqueen": {
+        "method": "use item",
+        "required": "Moon Stone"
+    },
     "Nidorino": {
         "method": "level",
         "required": "16"
+    },
+    "Nidoking": {
+        "method": "use item",
+        "required": "Moon Stone"
+    },
+    "Clefairy": {
+        "method": "friendship",
+        "required": "Friendship"
+    },
+    "Clefable": {
+        "method": "use item",
+        "required": "Moon Stone"
+    },
+    "Ninetales": {
+        "method": "use item",
+        "required": "Fire Stone"
+    },
+    "Jigglypuff": {
+        "method": "friendship",
+        "required": "Friendship"
+    },
+    "Wigglytuff": {
+        "method": "use item",
+        "required": "Moon Stone"
     },
     "Golbat": {
         "method": "level",
         "required": "22"
     },
-    "Crobat": {
-        "method": "level",
-        "required": "34"
-    },
     "Gloom": {
         "method": "level",
         "required": "17"
+    },
+    "Vileplume": {
+        "method": "use item",
+        "required": "Leaf Stone"
     },
     "Parasect": {
         "method": "level",
@@ -107,9 +143,17 @@ const EvoData = {
         "method": "level",
         "required": "28"
     },
+    "Arcanine": {
+        "method": "use item",
+        "required": "Fire Stone"
+    },
     "Poliwhirl": {
         "method": "level",
         "required": "18"
+    },
+    "Poliwrath": {
+        "method": "use item",
+        "required": "Water Stone"
     },
     "Kadabra": {
         "method": "level",
@@ -129,7 +173,11 @@ const EvoData = {
     },
     "Weepinbell": {
         "method": "level",
-        "required": "21"
+        "required": "17"
+    },
+    "Victreebel": {
+        "method": "use item",
+        "required": "Leaf Stone"
     },
     "Tentacruel": {
         "method": "level",
@@ -149,7 +197,7 @@ const EvoData = {
     },
     "Slowbro": {
         "method": "level",
-        "required": "34"
+        "required": "42"
     },
     "Magneton": {
         "method": "level",
@@ -167,6 +215,10 @@ const EvoData = {
         "method": "level",
         "required": "33"
     },
+    "Cloyster": {
+        "method": "use item",
+        "required": "Water Stone"
+    },
     "Haunter": {
         "method": "level",
         "required": "25"
@@ -183,17 +235,21 @@ const EvoData = {
         "method": "level",
         "required": "28"
     },
-    "Electrode": {
-        "method": "level",
-        "required": "30"
+    "Exeggutor": {
+        "method": "use item",
+        "required": "Leaf Stone"
     },
     "Marowak": {
         "method": "level",
         "required": "28"
     },
-    "Lickilicky": {
+    "Hitmonlee": {
         "method": "level",
-        "required": "33"
+        "required": "20 (Atk > Def)"
+    },
+    "Hitmonchan": {
+        "method": "level",
+        "required": "20 (Atk < Def)"
     },
     "Weezing": {
         "method": "level",
@@ -203,13 +259,9 @@ const EvoData = {
         "method": "level",
         "required": "42"
     },
-    "Politoed": {
-        "method": "level",
-        "required": "35"
-    },
-    "Tangrowth": {
-        "method": "level",
-        "required": "34"
+    "Chansey": {
+        "method": "use item",
+        "required": "Oval Stone"
     },
     "Seadra": {
         "method": "level",
@@ -219,13 +271,41 @@ const EvoData = {
         "method": "level",
         "required": "28"
     },
+    "Starmie": {
+        "method": "use item",
+        "required": "Water Stone"
+    },
+    "Mr-Mime": {
+        "method": "known move",
+        "required": "Knows Mimic"
+    },
+    "Jynx": {
+        "method": "level",
+        "required": "30"
+    },
+    "Electabuzz": {
+        "method": "level",
+        "required": "29"
+    },
+    "Magmar": {
+        "method": "level",
+        "required": "29"
+    },
     "Gyarados": {
         "method": "level",
         "required": "20"
     },
-    "Porygon2": {
-        "method": "level",
-        "required": "29"
+    "Vaporeon": {
+        "method": "use item",
+        "required": "Water Stone"
+    },
+    "Jolteon": {
+        "method": "use item",
+        "required": "Thunder Stone"
+    },
+    "Flareon": {
+        "method": "use item",
+        "required": "Fire Stone"
     },
     "Omastar": {
         "method": "level",
@@ -235,13 +315,17 @@ const EvoData = {
         "method": "level",
         "required": "32"
     },
+    "Snorlax": {
+        "method": "friendship",
+        "required": "Friendship"
+    },
     "Dragonair": {
         "method": "level",
         "required": "30"
     },
     "Dragonite": {
         "method": "level",
-        "required": "55"
+        "required": "45"
     },
     "Bayleef": {
         "method": "level",
@@ -283,25 +367,17 @@ const EvoData = {
         "method": "level",
         "required": "22"
     },
+    "Crobat": {
+        "method": "level",
+        "required": "34"
+    },
     "Lanturn": {
         "method": "level",
         "required": "27"
     },
-    "Pikachu": {
-        "method": "level",
-        "required": "2"
-    },
-    "Clefairy": {
-        "method": "level",
-        "required": "2"
-    },
-    "Jigglypuff": {
-        "method": "level",
-        "required": "2"
-    },
     "Togetic": {
-        "method": "level",
-        "required": "2"
+        "method": "friendship",
+        "required": "Friendship"
     },
     "Xatu": {
         "method": "level",
@@ -315,9 +391,25 @@ const EvoData = {
         "method": "level",
         "required": "30"
     },
+    "Bellossom": {
+        "method": "use item",
+        "required": "Sun Stone"
+    },
+    "Marill": {
+        "method": "level",
+        "required": "7"
+    },
     "Azumarill": {
         "method": "level",
         "required": "18"
+    },
+    "Sudowoodo": {
+        "method": "level",
+        "required": "20"
+    },
+    "Politoed": {
+        "method": "level",
+        "required": "35"
     },
     "Skiploom": {
         "method": "level",
@@ -327,33 +419,45 @@ const EvoData = {
         "method": "level",
         "required": "27"
     },
-    "Ambipom": {
-        "method": "level",
-        "required": "32"
-    },
     "Sunflora": {
         "method": "level",
         "required": "22"
-    },
-    "Yanmega": {
-        "method": "level",
-        "required": "33"
     },
     "Quagsire": {
         "method": "level",
         "required": "20"
     },
+    "Espeon": {
+        "method": "use item",
+        "required": "Sun Stone"
+    },
+    "Umbreon": {
+        "method": "use item",
+        "required": "Moon Stone"
+    },
+    "Slowking": {
+        "method": "use item",
+        "required": "Water Stone"
+    },
+    "Wobbuffet": {
+        "method": "level",
+        "required": "15"
+    },
     "Forretress": {
         "method": "level",
         "required": "38"
     },
-    "Gliscor": {
-        "method": "level",
-        "required": "38"
+    "Steelix": {
+        "method": "use item",
+        "required": "Metal Coat"
     },
     "Granbull": {
         "method": "level",
         "required": "23"
+    },
+    "Scizor": {
+        "method": "use item",
+        "required": "Metal Coat"
     },
     "Ursaring": {
         "method": "level",
@@ -367,33 +471,33 @@ const EvoData = {
         "method": "level",
         "required": "28"
     },
-    "Mamoswine": {
-        "method": "level",
-        "required": "40"
-    },
     "Octillery": {
         "method": "level",
         "required": "25"
+    },
+    "Mantine": {
+        "method": "level",
+        "required": "28"
     },
     "Houndoom": {
         "method": "level",
         "required": "24"
     },
+    "Kingdra": {
+        "method": "use item",
+        "required": "Dragon Scale"
+    },
     "Donphan": {
         "method": "level",
-        "required": "25"
+        "required": "35"
     },
-    "Jynx": {
-        "method": "level",
-        "required": "30"
-    },
-    "Electabuzz": {
+    "Porygon2": {
         "method": "level",
         "required": "29"
     },
-    "Magmar": {
+    "Hitmontop": {
         "method": "level",
-        "required": "29"
+        "required": "20 (Atk = Def)"
     },
     "Pupitar": {
         "method": "level",
@@ -429,15 +533,23 @@ const EvoData = {
     },
     "Mightyena": {
         "method": "level",
-        "required": "18"
+        "required": "17"
     },
     "Linoone": {
         "method": "level",
         "required": "20"
     },
+    "Silcoon": {
+        "method": "level",
+        "required": "7 (PV > 5)"
+    },
     "Beautifly": {
         "method": "level",
         "required": "10"
+    },
+    "Cascoon": {
+        "method": "level",
+        "required": "7 (PV < 5)"
     },
     "Dustox": {
         "method": "level",
@@ -454,6 +566,10 @@ const EvoData = {
     "Nuzleaf": {
         "method": "level",
         "required": "14"
+    },
+    "Shiftry": {
+        "method": "use item",
+        "required": "Leaf Stone"
     },
     "Swellow": {
         "method": "level",
@@ -499,9 +615,9 @@ const EvoData = {
         "method": "level",
         "required": "24"
     },
-    "Marill": {
+    "Delcatty": {
         "method": "level",
-        "required": "7"
+        "required": "30"
     },
     "Lairon": {
         "method": "level",
@@ -518,6 +634,10 @@ const EvoData = {
     "Manectric": {
         "method": "level",
         "required": "26"
+    },
+    "Roselia": {
+        "method": "friendship",
+        "required": "Friendship"
     },
     "Swalot": {
         "method": "level",
@@ -575,6 +695,10 @@ const EvoData = {
         "method": "level",
         "required": "32"
     },
+    "Milotic": {
+        "method": "use item",
+        "required": "Shiny Stone"
+    },
     "Banette": {
         "method": "level",
         "required": "37"
@@ -583,9 +707,9 @@ const EvoData = {
         "method": "level",
         "required": "37"
     },
-    "Wobbuffet": {
+    "Chimecho": {
         "method": "level",
-        "required": "15"
+        "required": "25"
     },
     "Glalie": {
         "method": "level",
@@ -598,6 +722,14 @@ const EvoData = {
     "Walrein": {
         "method": "level",
         "required": "36"
+    },
+    "Huntail": {
+        "method": "use item",
+        "required": "Deep Sea Tooth"
+    },
+    "Gorebyss": {
+        "method": "use item",
+        "required": "Deep Sea Scale"
     },
     "Shelgon": {
         "method": "level",
@@ -663,17 +795,21 @@ const EvoData = {
         "method": "level",
         "required": "30"
     },
-    "Roselia": {
-        "method": "level",
-        "required": "2"
+    "Roserade": {
+        "method": "use item",
+        "required": "Shiny Stone"
     },
     "Wormadam": {
         "method": "level",
         "required": "20"
     },
+    "Mothim": {
+        "method": "use item",
+        "required": "Moon Stone"
+    },
     "Vespiquen": {
         "method": "level",
-        "required": "21"
+        "required": "25"
     },
     "Floatzel": {
         "method": "level",
@@ -681,27 +817,35 @@ const EvoData = {
     },
     "Cherrim": {
         "method": "level",
-        "required": "25"
+        "required": "23"
     },
     "Gastrodon": {
         "method": "level",
         "required": "30"
+    },
+    "Ambipom": {
+        "method": "level",
+        "required": "32"
     },
     "Drifblim": {
         "method": "level",
         "required": "28"
     },
     "Lopunny": {
-        "method": "level",
-        "required": "2"
+        "method": "friendship",
+        "required": "Friendship"
+    },
+    "Mismagius": {
+        "method": "use item",
+        "required": "Dusk Stone"
+    },
+    "Honchkrow": {
+        "method": "use item",
+        "required": "Dusk Stone"
     },
     "Purugly": {
         "method": "level",
         "required": "32"
-    },
-    "Chimecho": {
-        "method": "level",
-        "required": "2"
     },
     "Skuntank": {
         "method": "level",
@@ -711,10 +855,6 @@ const EvoData = {
         "method": "level",
         "required": "33"
     },
-    "Sudowoodo": {
-        "method": "level",
-        "required": "20"
-    },
     "Gabite": {
         "method": "level",
         "required": "24"
@@ -722,10 +862,6 @@ const EvoData = {
     "Garchomp": {
         "method": "level",
         "required": "48"
-    },
-    "Snorlax": {
-        "method": "level",
-        "required": "2"
     },
     "Lucario": {
         "method": "level",
@@ -747,93 +883,29 @@ const EvoData = {
         "method": "level",
         "required": "27"
     },
-    "Mantine": {
-        "method": "level",
-        "required": "28"
-    },
     "Abomasnow": {
         "method": "level",
         "required": "32"
     },
-    "Manaphy": {
-        "method": "level",
-        "required": "53"
-    },
-    "Raichu": {
+    "Weavile": {
         "method": "use item",
-        "required": "Thunderstone"
-    },
-    "Nidoqueen": {
-        "method": "use item",
-        "required": "Moon Stone"
-    },
-    "Nidoking": {
-        "method": "use item",
-        "required": "Moon Stone"
-    },
-    "Clefable": {
-        "method": "use item",
-        "required": "Moon Stone"
-    },
-    "Ninetales": {
-        "method": "use item",
-        "required": "Fire Stone"
-    },
-    "Wigglytuff": {
-        "method": "use item",
-        "required": "Moon Stone"
-    },
-    "Vileplume": {
-        "method": "use item",
-        "required": "Leaf Stone"
-    },
-    "Arcanine": {
-        "method": "use item",
-        "required": "Fire Stone"
-    },
-    "Poliwrath": {
-        "method": "use item",
-        "required": "Water Stone"
-    },
-    "Victreebel": {
-        "method": "use item",
-        "required": "Leaf Stone"
+        "required": "Razor Claw"
     },
     "Magnezone": {
         "method": "use item",
         "required": "Metal Coat"
     },
-    "Cloyster": {
-        "method": "use item",
-        "required": "Water Stone"
-    },
-    "Steelix": {
-        "method": "use item",
-        "required": "Metal Coat"
-    },
-    "Espeon": {
-        "method": "use item",
-        "required": "Sun Stone"
-    },
-    "Exeggutor": {
-        "method": "use item",
-        "required": "Leaf Stone"
+    "Lickilicky": {
+        "method": "level",
+        "required": "33"
     },
     "Rhyperior": {
         "method": "use item",
         "required": "Protector"
     },
-    "Kingdra": {
-        "method": "use item",
-        "required": "Dragon Scale"
-    },
-    "Starmie": {
-        "method": "use item",
-        "required": "Water Stone"
-    },
-    "Scizor": {
-        "method": "use item",
-        "required": "Metal Coat"
+    "Tangrowth": {
+        "method": "level",
+        "required": "34"
     },
     "Electivire": {
         "method": "use item",
@@ -843,81 +915,53 @@ const EvoData = {
         "method": "use item",
         "required": "Magmarizer"
     },
-    "Leafeon": {
-        "method": "use item",
-        "required": "Leaf Stone"
-    },
     "Togekiss": {
         "method": "use item",
         "required": "Shiny Stone"
     },
-    "Honchkrow": {
-        "method": "use item",
-        "required": "Dusk Stone"
+    "Yanmega": {
+        "method": "level",
+        "required": "33"
     },
-    "Mismagius": {
+    "Leafeon": {
         "method": "use item",
-        "required": "Dusk Stone"
+        "required": "Leaf Stone"
     },
-    "Weavile": {
+    "Glaceon": {
         "method": "use item",
-        "required": "Razor Claw"
+        "required": "Shiny Stone"
+    },
+    "Gliscor": {
+        "method": "level",
+        "required": "38"
+    },
+    "Mamoswine": {
+        "method": "level",
+        "required": "40"
     },
     "Porygon-Z": {
         "method": "use item",
         "required": "Dubious Disc"
     },
-    "Shiftry": {
+    "Gallade": {
         "method": "use item",
-        "required": "Leaf Stone"
+        "required": "Dawn Stone"
     },
     "Probopass": {
         "method": "use item",
-        "required": "Thunderstone"
-    },
-    "Delcatty": {
-        "method": "use item",
-        "required": "Moon Stone"
-    },
-    "Roserade": {
-        "method": "use item",
-        "required": "Shiny Stone"
-    },
-    "Milotic": {
-        "method": "use item",
-        "required": "Shiny Stone"
+        "required": "Thunder Stone"
     },
     "Dusknoir": {
         "method": "use item",
         "required": "Reaper Cloth"
     },
-    "Huntail": {
+    "Froslass": {
         "method": "use item",
-        "required": "DeepSeaTooth"
+        "required": "Dawn Stone"
     },
-    "Chansey": {
-        "method": "use item",
-        "required": "Oval Stone"
-    },
-    "Umbreon": {
-        "method": "use item",
-        "required": "Moon Stone"
-    },
-    "Vaporeon": {
-        "method": "use item",
-        "required": "Water Stone"
-    },
-    "Jolteon": {
-        "method": "use item",
-        "required": "Thunder Stone"
-    },
-    "Flareon": {
-        "method": "use item",
-        "required": "Fire Stone"
-    },
-    "Glaceon": {
-        "method": "use item",
-        "required": "Shiny Stone"
+    "Manaphy": {
+        "method": "level",
+        "required": "53"
     }
 }
 
