@@ -63,7 +63,7 @@ function DetailView(props) {
                         )}
                     </div>
                 </div>
-                {SsMon?.bp ?
+                {SsMon?.bs ?
                     <div className="midPanel">
                         <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
                             <div>HP:</div>
@@ -98,7 +98,7 @@ function DetailView(props) {
                                 Abilities:
                             </div>
                             <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', fontSize: '1vw' }}>
-                                {SsMon.abilities.map(a =>
+                                {[...new Set(SsMon.abilities ?? [])].filter(a => a && a !== '-').map(a =>
                                     <div key={a}>{a}</div>
                                 )}
                             </div>
